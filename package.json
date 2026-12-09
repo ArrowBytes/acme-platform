@@ -1,0 +1,3 @@
+{ "name": "acme-platform", "private": true, "workspaces": ["packages/*"],
+  "scripts": { "build": "turbo run build", "format": "prettier --write ." },
+  "devDependencies": { "turbo": "^2.0.0", "prettier": "^3.3.0" } }

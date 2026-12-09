@@ -1,0 +1,11 @@
+services:
+  web:
+    build: ./packages/web
+  ml-api:
+    build: ./services/ml-api
+  worker:
+    build: ./services/worker
+  redis:
+    image: redis:7.2
+  db:
+    image: postgres
